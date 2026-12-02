@@ -25,8 +25,11 @@ See [Vite Configuration Reference](https://vite.dev/config/).
 
 ## Project Setup
 
+Use Node.js 24.12 or later within the Node.js 24 release line. If you use nvm,
+run `nvm install` in the project directory.
+
 ```sh
-npm install
+npm ci
 ```
 
 ### Compile and Hot-Reload for Development
