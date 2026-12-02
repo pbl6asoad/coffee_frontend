@@ -8,7 +8,12 @@
     "build": "npm run type-check && npm run build-only --",
     "preview": "vite preview",
     "build-only": "vite build",
-    "type-check": "vue-tsc --build"
+    "type-check": "vue-tsc --build",
+    "api:generate": "openapi-typescript openapi/cafes.fixture.json -o src/shared/api/schema.d.ts",
+    "api:check": "openapi-typescript openapi/cafes.fixture.json -o src/shared/api/schema.d.ts --check",
+    "mock:api": "node scripts/mock-api.mjs",
+    "test": "vitest run tests/unit",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
     "@tanstack/vue-query": "^5.108.4",
@@ -19,11 +24,13 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.65.2",
+    "@tailwindcss/vite": "^4.3.5",
     "@tsconfig/node24": "^24.0.5",
     "@types/node": "^24.13.4",
     "@vitejs/plugin-vue": "^6.0.8",
     "@vue/tsconfig": "^0.9.1",
     "openapi-typescript": "^7.13.0",
+    "tailwindcss": "^4.3.5",
     "typescript": "~5.9.3",
     "vite": "^8.2.2",
     "vite-plugin-vue-devtools": "^8.2.1",

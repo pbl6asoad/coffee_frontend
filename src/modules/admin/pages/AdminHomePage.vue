@@ -1,6 +1,9 @@
+<script setup lang="ts">
+import { UiPageSection } from '@/shared/ui'
+</script>
+
 <template>
-  <section>
-    <h1>Админка</h1>
+  <UiPageSection title="Админка">
     <p>Здесь появится панель управления.</p>
-  </section>
+  </UiPageSection>
 </template>

@@ -1,0 +1,40 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Krug offline fixture",
+    "description": "Training schema for the public cafe list. The pilot API will supply its own versioned OpenAPI snapshot.",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/cafes": {
+      "get": {
+        "operationId": "listCafes",
+        "responses": {
+          "200": {
+            "description": "Participating cafes",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": { "$ref": "#/components/schemas/Cafe" }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Cafe": {
+        "type": "object",
+        "required": ["id", "name"],
+        "properties": {
+          "id": { "type": "integer" },
+          "name": { "type": "string" }
+        }
+      }
+    }
+  }
+}

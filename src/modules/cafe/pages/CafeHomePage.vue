@@ -1,6 +1,9 @@
+<script setup lang="ts">
+import { UiPageSection } from '@/shared/ui'
+</script>
+
 <template>
-  <section>
-    <h1>Интерфейс кафе</h1>
+  <UiPageSection title="Интерфейс кафе">
     <p>Здесь появится рабочее пространство кафе.</p>
-  </section>
+  </UiPageSection>
 </template>

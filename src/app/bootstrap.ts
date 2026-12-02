@@ -4,6 +4,7 @@ import { createApp } from 'vue'
 import App from './App.vue'
 import { createQueryClient } from './queryClient'
 import router from './router'
+import './styles.css'
 
 export function mountApp(container: string) {
   const app = createApp(App)

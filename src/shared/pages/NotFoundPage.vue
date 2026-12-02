@@ -1,6 +1,14 @@
+<script setup lang="ts">
+import { UiPageSection } from '@/shared/ui'
+</script>
+
 <template>
-  <section>
-    <h1>Страница не найдена</h1>
-    <p>Проверьте адрес или вернитесь на <RouterLink :to="{ name: 'client' }">главную</RouterLink>.</p>
-  </section>
+  <UiPageSection title="Страница не найдена">
+    <p>
+      Проверьте адрес или вернитесь на
+      <RouterLink class="font-semibold text-brand underline" :to="{ name: 'client' }">
+        главную
+      </RouterLink>.
+    </p>
+  </UiPageSection>
 </template>

@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #f7f8f6;
+  --color-surface: #ffffff;
+  --color-ink: #202625;
+  --color-muted: #52615b;
+  --color-line: #e2e8e3;
+  --color-brand: #187755;
+  --color-brand-strong: #135c42;
+}
+
+@layer base {
+  html {
+    font-synthesis: none;
+  }
+
+  :where(a, button):focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 4px;
+  }
+}
