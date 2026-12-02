@@ -1,6 +1,3 @@
-import { createApp } from 'vue'
-import { createPinia } from 'pinia'
-import App from './App.vue'
-import router from './app/router'
+import { mountApp } from './app/bootstrap'
 
-createApp(App).use(createPinia()).use(router).mount('#app')
+mountApp('#app')
